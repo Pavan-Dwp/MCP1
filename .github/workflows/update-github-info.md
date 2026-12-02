@@ -10,6 +10,7 @@ permissions:
   contents: read
   pull-requests: write
   copilot-requests: write
+  
 
 engine:
   id: copilot
