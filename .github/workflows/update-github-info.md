@@ -18,6 +18,9 @@ network:
 engine:
    id: copilot
    copilot-sdk: true
+permissions:
+  contents: read
+  copilot-requests: write
 ---
 
 # Update Mona's GitHub Info website
