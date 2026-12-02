@@ -1,17 +1,14 @@
-
 ---
 name: update-github-info
 
 on:
-  schedule:
-    - cron: "0 9 * * *"
+  schedule: daily
   workflow_dispatch:
 
 permissions:
   contents: read
-  
-  
- 
+  copilot-requests: write
+
 engine:
   id: copilot
   copilot-sdk: true
@@ -32,7 +29,6 @@ safe-outputs:
     title-prefix: "[github-info] "
     allowed-files:
       - site/content/github-info.md
-
 ---
 
 # Update GitHub Information
