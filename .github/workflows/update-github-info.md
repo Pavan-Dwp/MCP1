@@ -3,13 +3,13 @@
 name: update-github-info
 
 on:
-  schedule: daily
+  schedule:
+    - cron: "0 9 * * *"
   workflow_dispatch:
 
 permissions:
   contents: read
   pull-requests: write
-  copilot-requests: write
   
  
 engine:
